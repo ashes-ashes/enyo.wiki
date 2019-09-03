@@ -1,1 +1,1 @@
-Welcome to the enyo wiki!
+this is the enyo wiki
