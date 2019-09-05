@@ -10,9 +10,9 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-index on `username`
-index on `email, unique: true`
-index on `session_token, unique: true`
+* index on `username`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
 ## servers
 
@@ -24,8 +24,8 @@ index on `session_token, unique: true`
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-`owner_id` references `users`
-index on `name`
+* `owner_id` references `users`
+* index on `name`
 
 ## channels
 
@@ -38,8 +38,8 @@ index on `name`
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-`server_id` references `servers`
-index on `name`
+* `server_id` references `servers`
+* index on `name`
 
 ## pms
 
@@ -60,8 +60,8 @@ index on `name`
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-`author_id` references `users`
-`channel_id` references `channels`
+* `author_id` references `users`
+* `channel_id` references `channels`
 
 ## memberships
 
@@ -74,8 +74,8 @@ index on `name`
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-`user_id` references `users`
-`server_id` references `servers`
+* `user_id` references `users`
+* `server_id` references `servers`
 
 ## channel_memberships
 
@@ -87,5 +87,5 @@ index on `name`
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-`user_id` references `users`
-`channel_id` references `channels`
+* `user_id` references `users`
+* `channel_id` references `channels`
