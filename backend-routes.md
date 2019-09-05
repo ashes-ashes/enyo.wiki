@@ -2,17 +2,17 @@
 * `GET` `/` `StaticPagesController#root`
 
 ##API Endpoints
-`**##users**`
+**##`users`**
 `GET` `/api/users`
 `POST` `/api/users`
 
-`**##session**`
+**##`session`**
 `POST` `/api/session` - sign in
 `DELETE` `/api/session` - log out
 
-`**##servers**`
+**##`servers`**
 
-`**##channels**`
+**##`channels`**
 
-`**##messages**`
+**##`messages`**
 `GET` `/api/messages/:id` - gets a message
