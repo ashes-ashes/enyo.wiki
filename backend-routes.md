@@ -28,3 +28,11 @@
 * `POST` `/api/channels/:channel_id/messages` - posts a message
 * `PATCH` `/api/messages/:id` - edits a message
 * `DELETE` `/api/messages/:id` - deletes a message
+
+## **`memberships`**
+* `POST` `/api/servers/:server_id/memberships` - creates a membership
+* `DELETE` `/api/servers/:server_id/memberships` - deletes a membership
+
+## **`channel_memberships`**
+* `POST` `/api/channels/:channel_id/memberships` - creates a channel membership
+* `DELETE` `/api/channels/:channel_id/memberships` - deletes a channel membership
