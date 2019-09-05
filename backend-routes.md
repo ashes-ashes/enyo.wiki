@@ -11,20 +11,20 @@
 * `DELETE` `/api/session` - log out
 
 ## **`servers`**
-`GET` `/api/servers/:id` - gets a server
-`POST` `/api/servers` - creates a server
-`PATCH` `/api/servers/:id` - edits a server
-`DELETE` `/api/servers/:id` - deletes a server
+* `GET` `/api/servers/:id` - gets a server
+* `POST` `/api/servers` - creates a server
+* `PATCH` `/api/servers/:id` - edits a server
+* `DELETE` `/api/servers/:id` - deletes a server
 
 
 ## **`channels`**
-`GET` `/api/channels/:id` - gets a channel
-`POST` `/api/channels` - creates a channel
-`PATCH` `/api/channels/:id` - edits a channel
-`DELETE` `/api/channels/:id` - deletes a channel
+* `GET` `/api/channels/:id` - gets a channel
+* `POST` `/api/channels` - creates a channel
+* `PATCH` `/api/channels/:id` - edits a channel
+* `DELETE` `/api/channels/:id` - deletes a channel
 
 ## **`messages`**
-`GET` `/api/messages/:id` - gets a message
-`POST` `/api/channels/:channel_id/messages` - posts a message
-`PATCH` `/api/messages/:id` - edits a message
-`DELETE` `/api/messages/:id` - deletes a message
+* `GET` `/api/messages/:id` - gets a message
+* `POST` `/api/channels/:channel_id/messages` - posts a message
+* `PATCH` `/api/messages/:id` - edits a message
+* `DELETE` `/api/messages/:id` - deletes a message
