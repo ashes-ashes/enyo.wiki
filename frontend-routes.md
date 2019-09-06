@@ -1,12 +1,36 @@
 # Frontend Routes
 ***
-Main Components – 
+
+Main Components (Chat) – 
 * `Root`
   * `App`
-    * `Header`
-    * `LeftNav`
-      * `ServerBar`
-      * `ChannelBar`
-      * `UserBar`
-    * `MainChat`
-    * `RightNav`
+    * `ServerNav`
+    * (main)
+
+Routes - 
+* `/servers`
+  * `ServerDisplay`
+  * `TopBar`
+* `/servers/@me`
+  * `FriendsList`
+    * `FriendsListItem`
+  * `PMChannelNav`
+    * `PMChannelsList`
+      * `PMChannelsListItem`
+    * `UserDisplayBar`
+  * `/servers/@me/channels/:channelId`
+    * `ChatDisplay`
+      * `MessagesIndex`
+        * `MessagesIndexItem`
+      * `MessageForm`
+* `/servers/:serverId/channels/:channelId
+  * `ChannelNav`
+    * `ServerDropdown`
+    * `ChannelsList`
+      * `ChannelsListItem`
+    * `ChatDisplay`
+      * `MessagesIndex`
+        * `MessagesIndexItem`
+      * `MessageForm`
+    * `MembersList`
+      * `MembersListItem`
