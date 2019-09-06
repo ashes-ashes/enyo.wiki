@@ -24,11 +24,28 @@
         name: 'enyo dev server',
         owner_id: 1
       },
-    channels: {};
+    channels: {
+      1: {
+        id: 1,
+        name: 'q-and-a'
+        server_id: 1,
+        description: 'ask questions about enyo'
+      };
+      2: {
+        id: 2,
+        name: '',
+        server_id: 0,
+        description: ''
+      };
     messages: {};
   },
-  session: {};
-  errors: {};
+  ui: {
+    
+  };
+  session: { currentUserId: 5 };
+  errors: {
+    channelForm: ["Channel name cannot be blank"]
+  };
 
 }
 ```
