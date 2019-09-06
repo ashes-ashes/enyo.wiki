@@ -11,6 +11,10 @@ Routes -
 * `/servers`
   * `ServerDisplay`
   * `TopBar`
+* `/servers/new`
+  * `ServerForm`
+* `/servers/edit`
+  * `ServerSettingsForm`
 * `/servers/@me`
   * `FriendsList`
     * `FriendsListItem`
@@ -34,3 +38,5 @@ Routes -
       * `MessageForm`
     * `MembersList`
       * `MembersListItem`
+* `/settings/` (custom route)
+  * `UserSettingsForm`
