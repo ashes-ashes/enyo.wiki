@@ -41,14 +41,6 @@
 * `server_id` references `servers`
 * index on `name`
 
-## pms
-
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
-
 ## messages
 
 | column name | data type | details               |
