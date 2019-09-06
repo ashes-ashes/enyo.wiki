@@ -1,9 +1,6 @@
 ## HTML
 * `GET` `/` `StaticPagesController#root`
 
-* `new` – `/session/new`
-* `new` - `/user/new/`
-
 ## API Endpoints
 ## **`users`**
 * `GET` `/api/users`
