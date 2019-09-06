@@ -23,7 +23,7 @@ Routes -
       * `MessagesIndex`
         * `MessagesIndexItem`
       * `MessageForm`
-* `/servers/:serverId/channels/:channelId
+* `/servers/:serverId/channels/:channelId`
   * `ChannelNav`
     * `ServerDropdown`
     * `ChannelsList`
