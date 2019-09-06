@@ -2,8 +2,6 @@
 * Users can sign up, sign in, and log out
 * Users can use a demo login
 
-### Hosting on Heroku
-
 ### Servers
 
 * Logged in users can create and join servers
@@ -26,3 +24,5 @@
 * Private messages cannot be joined by other users
 
 ### A production README
+
+### Hosting on Heroku
