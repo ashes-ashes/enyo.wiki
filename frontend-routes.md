@@ -35,6 +35,7 @@ Routes -
     * `ChatDisplay`
       * `MessagesIndex`
         * `MessagesIndexItem`
+          * `MessagesEditForm` (`/message/:messageId/edit`)
       * `MessageForm`
     * `MembersList`
       * `MembersListItem`
