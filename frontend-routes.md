@@ -1,16 +1,22 @@
 # Frontend Routes
 ***
 
-Main Components (Chat) – 
+Main Components – 
 * `Root`
   * `App`
-    * `ServerNav`
-    * (main)
+   * (main)
 
 Routes - 
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
 * `/servers`
-  * `ServerDisplay`
-  * `TopBar`
+  * `ServerNav`
+    * `ServerDisplay`
+    * `TopBar`
 * `/servers/new`
   * `ServerForm`
 * `/servers/edit`
