@@ -24,6 +24,7 @@
         name: 'enyo dev server',
         owner_id: 1
       },
+    },
     channels: {
       1: {
         id: 1,
@@ -37,7 +38,25 @@
         server_id: 0,
         description: ''
       };
-    messages: {};
+    messages: {
+      1: {
+         id: 1,
+         body: 'testing one two three',
+         author_id: 1,
+         channel_id: 1
+      };
+      2: {
+         id: 2,
+         body: 'AHAHA NAILED IT',
+         author_id: 1,
+         channel_id: 1
+      };
+      3: {
+         id: 3,
+         body: 'niiiiiice',
+         author_id: 2,
+         channel_id: 1
+      };
   },
   ui: {
     
