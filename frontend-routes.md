@@ -40,5 +40,6 @@ Routes -
       * `MessageForm`
     * `MembersList`
       * `MembersListItem`
+        * `UserInfoDropdown`
 * `/settings/` (custom route)
   * `UserSettingsForm`
