@@ -30,12 +30,14 @@
         id: 1,
         name: 'q-and-a'
         server_id: 1,
+        private: false,
         description: 'ask questions about enyo'
       };
       2: {
         id: 2,
         name: '',
         server_id: 0,
+        private: true,
         description: ''
       };
     messages: {
@@ -57,11 +59,35 @@
          author_id: 2,
          channel_id: 1
       };
+    };
+    memberships {
+      1: {
+      id: 1,
+      user_id: 1,
+      server_id: 1,
+      nickname: 'grand high poobah'
+    };
+      2: {
+      id: 2,
+      user_id: 2,
+      server_id: 1
+    };
+    channelMemberships {
+      1: {
+      id: 1,
+      user_id: 1,
+      channel_id: 2,
+    };
+      2: {
+      id: 2,
+      user_id: 2,
+      channel_id: 2
+    };
   },
   ui: {
     
   };
-  session: { currentUserId: 5 };
+  session: { currentUserId: 2 };
   errors: {
     channelForm: ["Channel name cannot be blank"]
   };
