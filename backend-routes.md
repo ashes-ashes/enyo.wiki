@@ -28,7 +28,7 @@
 * `PATCH` `/api/messages/:id` - edits a message
 * `DELETE` `/api/messages/:id` - deletes a message
 
-## **`memberships`**
+## **`server_memberships`**
 * `POST` `/api/servers/:server_id/memberships` - creates a membership
 * `DELETE` `/api/servers/:server_id/memberships` - deletes a membership
 
