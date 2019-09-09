@@ -6,15 +6,11 @@
     id: 1,
     username: 'ash',
     email: 'ashes-ashes@enyo.talk',
-    serverIds: [0, 1],
-    channelIds: [2]
    },
    2: {
     id: 2,
     username: 'zee',
     email: 'smokebomb@gmail.com'
-    serverIds: [0, 1],
-    channelIds: [2]
    }
   },
   servers: {
