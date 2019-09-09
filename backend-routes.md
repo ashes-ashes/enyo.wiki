@@ -24,7 +24,6 @@
 * `DELETE` `/api/channels/:id` - deletes a channel
 
 ## **`messages`**
-* `GET` `/api/messages/:id` - gets a message
 * `POST` `/api/channels/:channel_id/messages` - posts a message
 * `PATCH` `/api/messages/:id` - edits a message
 * `DELETE` `/api/messages/:id` - deletes a message
