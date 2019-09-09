@@ -29,15 +29,15 @@
 
 ## channels
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| name        | string    | not null              |
-| server_id   | integer   | not null              |
-| private     | boolean   | not null              |
-| description | string    | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| column name | data type | details                  |
+|-------------|-----------|--------------------------|
+| id          | integer   | not null, primary key    |
+| name        | string    | not null                 |
+| server_id   | integer   | not null                 |
+| private     | boolean   | not null, default: false |
+| description | string    |                          |
+| created_at  | datetime  | not null                 |
+| updated_at  | datetime  | not null                 |
 
 * `server_id` references `servers`
 * index on `name`
@@ -56,7 +56,7 @@
 * `author_id` references `users`
 * `channel_id` references `channels`
 
-## memberships
+## server_memberships
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -76,7 +76,7 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null              |
-| channel_id       | integer   | not null              |
+| channel_id  | integer   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
