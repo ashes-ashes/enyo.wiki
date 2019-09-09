@@ -21,12 +21,13 @@
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
 | owner_id    | integer   | not null              |
-| invite_code | string    | not null              |
+| invite_code | string    | not null, unique      |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
 * `owner_id` references `users`
 * index on `name`
+* index on `invite_code`
 
 ## channels
 
