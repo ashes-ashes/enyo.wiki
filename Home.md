@@ -1,6 +1,6 @@
 welcome to the **enyo wiki**.
 
-[enyo live](thiswillbeanurl)
+[enyo live](https://enyo-chat.herokuapp.com/)
 
 * [mvp list](https://github.com/ashes-ashes/enyo/wiki/mvps)
 * [schema](https://github.com/ashes-ashes/enyo/wiki/schema)
