@@ -36,7 +36,6 @@
 |-------------|-----------|--------------------------|
 | id          | integer   | not null, primary key    |
 | name        | string    | not null                 |
-| server_id   | integer   | not null                 |
 | private     | boolean   | not null, default: false |
 | description | string    |                          |
 | created_at  | datetime  | not null                 |
@@ -44,6 +43,16 @@
 
 * `server_id` references `servers`
 * index on `name`
+
+## channel_servers
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| channel_id  | integer   | not null              |
+| server_id   | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 ## messages
 
